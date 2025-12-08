@@ -116,9 +116,7 @@ app.use('*', (req, res) => {
 // START SERVER
 const PORT = 3000;
 app.listen(PORT, () => {
-  console.log('=========================================');
   console.log('Healthcare Lead Verification API');
-  console.log('=========================================');
   console.log(` Server: http://localhost:${PORT}`);
   console.log(`Health: http://localhost:${PORT}`);
   console.log(`Verify: POST http://localhost:${PORT}/api/verify`);
@@ -127,5 +125,4 @@ app.listen(PORT, () => {
   console.log('   1. Get n8n webhook URL');
   console.log('   2. Run workflow');
   console.log('   3. Test with Postman');
-  console.log('=========================================');
 });
