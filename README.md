@@ -9,7 +9,7 @@ An Express.js API for verifying healthcare leads with validation and third-party
 ### Installation
 1. Clone the repository:
 ```bash
-git clone clone https://github.com/furqansautomation/Lead-Verification-API.git
+git clone https://github.com/furqansautomation/Lead-Verification-API.git
 cd Lead-Verification-API
 Install dependencies:
 # Install dependencies
