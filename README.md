@@ -1,30 +1,4 @@
-# Healthcare Lead Verification API
-
-An Express.js API that verifies healthcare provider leads by integrating with n8n workflow and Google Gemini AI.
-
-## Quick Start
-
-### Prerequisites
-- Node.js 18 or higher
-- n8n webhook URL (provided separately)
-- n8n workflow must be active
-
-### Installation
-```bash
-# Clone repository
-git clone https://github.com/furqansautomation/Lead-Verification-API.git
-cd lead-verification-api
-
-# Install dependencies
-npm install
-
-# Configure n8n webhook URL
-const n8nWebhookUrl = 'https://furqans09.app.n8n.cloud/webhook/f145950d-3905-4fb4-a9ac-bf5a6d88e16';
-
-# Start server
-npm start
-
-A REST API for verifying healthcare leads with validation and third-party data integration.
+An Express.js API for verifying healthcare leads with validation and third-party data integration.
 
 ## Quick Start
 
